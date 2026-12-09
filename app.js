@@ -987,7 +987,10 @@ function renderOpenPositions() {
             <td>
                 <button class="btn btn-sm btn-success me-1" onclick="handleModifyPosition('${pos.id}', 'add')">Renforcer</button>
                 <button class="btn btn-sm btn-warning me-1" onclick="handleModifyPosition('${pos.id}', 'close')">Clôturer</button>
-                <button class="btn btn-sm btn-primary" onclick="handleEditPosition('${pos.id}')">Modifier</button>
+                <button class="btn btn-sm btn-primary me-1" onclick="handleEditPosition('${pos.id}')">Modifier</button>
+                <button class="btn btn-sm btn-outline-danger" onclick="deletePosition('${pos.id}')" title="Supprimer cette position">
+                    <i class="bi bi-trash" aria-hidden="true"></i><span class="visually-hidden">Supprimer</span>
+                </button>
             </td>`;
     });
 
